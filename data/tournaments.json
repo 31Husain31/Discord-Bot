@@ -1,0 +1,17 @@
+[
+  {
+    "id": "t-1774230218444",
+    "name": "Test",
+    "participantCount": 3,
+    "start": "2026-03-23T01:00:00.000Z",
+    "end": "2026-03-30T01:00:00.000Z",
+    "createdBy": "543464639451889703",
+    "participants": [
+      "A",
+      "B",
+      "C"
+    ],
+    "timeMode": "custom",
+    "votingClosed": true
+  }
+]

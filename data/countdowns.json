@@ -1,0 +1,22 @@
+[
+  {
+    "name": "Test",
+    "type": "tournament",
+    "timeMode": null,
+    "start": "2026-03-23T01:00:00.000Z",
+    "end": "2026-03-30T01:00:00.000Z",
+    "tournamentName": "Test",
+    "createdBy": "543464639451889703",
+    "createdAt": "2026-03-23T01:47:06.318Z"
+  },
+  {
+    "name": "Round 2",
+    "type": "general",
+    "timeMode": "auto",
+    "start": "2026-03-23T01:48:35.336Z",
+    "end": "2026-03-25T01:48:35.336Z",
+    "tournamentName": null,
+    "createdBy": "543464639451889703",
+    "createdAt": "2026-03-23T01:48:35.337Z"
+  }
+]
